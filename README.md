@@ -1,0 +1,22 @@
+﻿# Análise de balancete com Pandas
+
+## Problema
+Um balancete pode fechar (débitos = créditos) e ainda assim ter erros.
+
+## Solução
+O script lê o balancete em Excel, confere os totais, aponta contas com
+saldo invertido e resume os saldos por grupo.
+
+## Resultado
+Nos dados fictícios, os totais fecham, mas o Caixa aparece com saldo
+credor (estouro de caixa).
+
+![Balanço resumido](grafico.png)
+
+## Como usar (Windows)
+
+    py -3.13 -m venv venv
+    .\venv\Scripts\Activate.ps1
+    python -m pip install -r requirements.txt
+    python gerar_balancete.py
+    python analisar_balancete.py
