@@ -20,3 +20,14 @@ credor (estouro de caixa).
     python -m pip install -r requirements.txt
     python gerar_balancete.py
     python analisar_balancete.py
+
+## Indicadores
+
+Execute `python indicadores.py` para calcular:
+
+- Liquidez Corrente: 3,73
+- Liquidez Seca: 1,91
+- Liquidez Imediata: 0,70
+- Endividamento Geral: 20,2%
+
+Os dados são fictícios e incluem um erro proposital no Caixa, que afeta os indicadores.
