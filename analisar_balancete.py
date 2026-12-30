@@ -1,6 +1,8 @@
+import sys
+from leitor import ler_balancete
 import pandas as pd
 
-balancete = pd.read_excel('balancete.xlsx')
+balancete = ler_balancete(sys.argv[1] if len(sys.argv) > 1 else "balancete.xlsx")
 
 # 1. Débitos e créditos fecham?
 total_debito = balancete['Debito'].sum()

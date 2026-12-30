@@ -1,6 +1,8 @@
+import sys
+from leitor import ler_balancete
 import pandas as pd
 
-df = pd.read_excel("balancete.xlsx", dtype={"Codigo": str})
+df = ler_balancete(sys.argv[1] if len(sys.argv) > 1 else "balancete.xlsx")
 df["Saldo"] = df["Debito"] - df["Credito"]
 
 ac = df[df["Codigo"].str.startswith("1.1")]["Saldo"].sum()

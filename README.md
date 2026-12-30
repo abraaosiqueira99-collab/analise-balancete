@@ -31,3 +31,13 @@ Execute `python indicadores.py` para calcular:
 - Endividamento Geral: 20,2%
 
 Os dados são fictícios e incluem um erro proposital no Caixa, que afeta os indicadores.
+
+## Leitura de PDF
+
+A análise e os indicadores também aceitam um balancete em PDF com tabela:
+
+1. `python gerar_pdf.py` cria um PDF fictício
+2. `python analisar_balancete.py balancete.pdf`
+3. `python indicadores.py balancete.pdf`
+
+PDFs com outro layout ou valores com centavos exigem adaptação.
